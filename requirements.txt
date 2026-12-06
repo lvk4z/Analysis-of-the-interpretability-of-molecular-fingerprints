@@ -1,0 +1,10 @@
+# Python 3.11
+PyTDC==0.4.1
+rdkit-pypi==2022.9.5
+numpy<2
+pandas<3
+scikit-learn
+xgboost
+joblib
+matplotlib
+ipykernel
